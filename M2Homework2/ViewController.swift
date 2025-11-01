@@ -86,34 +86,34 @@ class ViewController: UIViewController {
     private func createConstraints() {
         NSLayoutConstraint.activate(
             [//Create constraints UIImageView
-                topImageView.leadingAnchor.constraint(equalTo: view.leadingAnchor, constant: 20),
-                topImageView.trailingAnchor.constraint(equalTo: view.trailingAnchor, constant: -20),
+                topImageView.leadingAnchor.constraint(equalTo: view.safeAreaLayoutGuide.leadingAnchor, constant: 20),
+                topImageView.trailingAnchor.constraint(equalTo: view.safeAreaLayoutGuide.trailingAnchor, constant: -20),
                 topImageView.topAnchor.constraint(equalTo: view.safeAreaLayoutGuide.topAnchor, constant: 26),
                 topImageView.heightAnchor.constraint(equalToConstant: view.bounds.height / 3.5),
                 //Create constraints UILabel
-                messageLabel.leadingAnchor.constraint(equalTo: view.leadingAnchor, constant: 20),
-                messageLabel.trailingAnchor.constraint(equalTo: view.trailingAnchor, constant: -20),
+                messageLabel.leadingAnchor.constraint(equalTo: view.safeAreaLayoutGuide.leadingAnchor, constant: 20),
+                messageLabel.trailingAnchor.constraint(equalTo: view.safeAreaLayoutGuide.trailingAnchor, constant: -20),
                 messageLabel.topAnchor.constraint(equalTo: topImageView.bottomAnchor, constant: 23),
                 //Create constraints UITextField
-                emailTextField.leadingAnchor.constraint(equalTo: view.leadingAnchor, constant: 20),
-                emailTextField.trailingAnchor.constraint(equalTo: view.trailingAnchor, constant: -20),
+                emailTextField.leadingAnchor.constraint(equalTo: view.safeAreaLayoutGuide.leadingAnchor, constant: 20),
+                emailTextField.trailingAnchor.constraint(equalTo: view.safeAreaLayoutGuide.trailingAnchor, constant: -20),
                 emailTextField.topAnchor.constraint(equalTo: messageLabel.bottomAnchor, constant: 20),
                 //Create constraints UITextField
-                themeTextField.leadingAnchor.constraint(equalTo: view.leadingAnchor, constant: 20),
-                themeTextField.trailingAnchor.constraint(equalTo: view.trailingAnchor, constant: -20),
+                themeTextField.leadingAnchor.constraint(equalTo: view.safeAreaLayoutGuide.leadingAnchor, constant: 20),
+                themeTextField.trailingAnchor.constraint(equalTo: view.safeAreaLayoutGuide.trailingAnchor, constant: -20),
                 themeTextField.topAnchor.constraint(equalTo: emailTextField.bottomAnchor, constant: 19),
                 //Create constraints UILabel
-                contentLabel.leadingAnchor.constraint(equalTo: view.leadingAnchor, constant: 39),
-                contentLabel.trailingAnchor.constraint(equalTo: view.trailingAnchor, constant: -20),
+                contentLabel.leadingAnchor.constraint(equalTo: view.safeAreaLayoutGuide.leadingAnchor, constant: 39),
+                contentLabel.trailingAnchor.constraint(equalTo: view.safeAreaLayoutGuide.trailingAnchor, constant: -20),
                 contentLabel.topAnchor.constraint(equalTo: themeTextField.bottomAnchor, constant: 23),
                 //Create constraints UITextView
-                contentTextView.leadingAnchor.constraint(equalTo: view.leadingAnchor, constant: 20),
-                contentTextView.trailingAnchor.constraint(equalTo: view.trailingAnchor, constant: -20),
+                contentTextView.leadingAnchor.constraint(equalTo: view.safeAreaLayoutGuide.leadingAnchor, constant: 20),
+                contentTextView.trailingAnchor.constraint(equalTo: view.safeAreaLayoutGuide.trailingAnchor, constant: -20),
                 contentTextView.topAnchor.constraint(equalTo: contentLabel.bottomAnchor, constant: 8),
                 contentTextView.heightAnchor.constraint(equalToConstant: 134),
                 //Create constraints UIButton
-                sendButton.leadingAnchor.constraint(equalTo: view.leadingAnchor, constant: 20),
-                sendButton.trailingAnchor.constraint(equalTo: view.trailingAnchor, constant: -20),
+                sendButton.leadingAnchor.constraint(equalTo: view.safeAreaLayoutGuide.leadingAnchor, constant: 20),
+                sendButton.trailingAnchor.constraint(equalTo: view.safeAreaLayoutGuide.trailingAnchor, constant: -20),
                 sendButton.bottomAnchor.constraint(equalTo: view.safeAreaLayoutGuide.bottomAnchor, constant: -20),
                 sendButton.heightAnchor.constraint(equalToConstant: 50)
             ]
